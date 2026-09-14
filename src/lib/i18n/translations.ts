@@ -30,7 +30,6 @@ export const localeNames: Record<Locale, string> = {
 export interface Dictionary {
   nav: {
     features: string;
-    testimonials: string;
     faq: string;
     cta: string;
   };
@@ -52,11 +51,6 @@ export interface Dictionary {
     title: string;
     subtitle: string;
     items: { title: string; desc: string }[];
-  };
-  testimonials: {
-    title: string;
-    subtitle: string;
-    items: { quote: string; name: string; role: string }[];
   };
   leadForm: {
     title: string;
@@ -152,7 +146,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
   pt: {
     nav: {
       features: "Recursos",
-      testimonials: "Depoimentos",
       faq: "Perguntas",
       cta: "Começar grátis",
     },
@@ -203,30 +196,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
     },
-    testimonials: {
-      title: "Vozes de quem já trilhou o caminho",
-      subtitle: "Histórias reais de quem experimentou essa jornada.",
-      items: [
-        {
-          quote:
-            "Descobri padrões geracionais que 10 anos de terapia não tinham revelado. A visualização na Árvore da Vida é reveladora.",
-          name: "Marina S.",
-          role: "Terapeuta holística",
-        },
-        {
-          quote:
-            "Uso com meus clientes toda semana. A combinação de Guematria com constelação sistêmica é única no mercado brasileiro.",
-          name: "Rafael M.",
-          role: "Coach sistêmico",
-        },
-        {
-          quote:
-            "As práticas diárias mudaram minha relação com minha mãe. Cada dia recebo um insight que faz sentido perfeito.",
-          name: "Cláudia P.",
-          role: "Buscadora espiritual",
-        },
-      ],
-    },
     leadForm: {
       title: "Comece sua jornada agora",
       subtitle:
@@ -257,23 +226,23 @@ export const dictionaries: Record<Locale, Dictionary> = {
           a: "Não. É uma ferramenta complementar de autoconhecimento e não substitui acompanhamento psicológico ou terapêutico profissional.",
         },
         {
-          q: "Posso cancelar minha assinatura a qualquer momento?",
-          a: "Sim, você pode cancelar quando quiser, direto nas configurações da sua conta, sem burocracia.",
+          q: "O Relatório Completo é uma assinatura?",
+          a: "Não. É um pagamento único para desbloquear o seu Relatório Completo em PDF — sem mensalidade e sem renovação automática.",
         },
         {
           q: "Meus dados familiares estão seguros?",
           a: "Sim. Seus dados são criptografados e nunca são compartilhados com terceiros.",
         },
         {
-          q: "Posso exportar meus insights?",
-          a: "Sim, os planos pagos permitem exportar relatórios e workbooks em PDF.",
+          q: "Como eu recebo o meu Relatório Completo?",
+          a: "Assim que o pagamento é confirmado, o PDF completo e personalizado é enviado automaticamente para o seu e-mail, com opção de reenvio caso não chegue.",
         },
       ],
     },
     finalCta: {
       title: "Pronto para iluminar seu caminho?",
       subtitle:
-        "Junte-se a milhares de pessoas que encontraram paz e clareza através da sabedoria da Árvore da Vida.",
+        "Descubra agora o padrão familiar que está moldando sua vida — e comece a mudar isso hoje, com a sabedoria da Árvore da Vida.",
       button: "Iniciar jornada grátis",
       note: "✦ Em breve: versão para terapeutas e facilitadores",
     },
@@ -750,7 +719,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
   en: {
     nav: {
       features: "Features",
-      testimonials: "Stories",
       faq: "FAQ",
       cta: "Start free",
     },
@@ -800,30 +768,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
     },
-    testimonials: {
-      title: "Voices from the community",
-      subtitle: "Real stories from people who walked this journey.",
-      items: [
-        {
-          quote:
-            "I discovered generational patterns that 10 years of therapy hadn't revealed. The Tree of Life visualization is eye-opening.",
-          name: "Marina S.",
-          role: "Holistic therapist",
-        },
-        {
-          quote:
-            "I use it with my clients every week. Combining Gematria with systemic constellation is unique in the market.",
-          name: "Rafael M.",
-          role: "Systemic coach",
-        },
-        {
-          quote:
-            "The daily practices changed my relationship with my mother. Every day I get an insight that makes perfect sense.",
-          name: "Claudia P.",
-          role: "Spiritual seeker",
-        },
-      ],
-    },
     leadForm: {
       title: "Start your journey now",
       subtitle: "Leave your name and email to unlock your free family map and continue straight into the app.",
@@ -853,22 +797,22 @@ export const dictionaries: Record<Locale, Dictionary> = {
           a: "No. It's a complementary self-knowledge tool and does not replace professional psychological or therapeutic support.",
         },
         {
-          q: "Can I cancel my subscription at any time?",
-          a: "Yes, you can cancel whenever you want, directly in your account settings, no hassle.",
+          q: "Is the Complete Report a subscription?",
+          a: "No. It's a one-time payment to unlock your Complete Report as a PDF — no monthly fee, no auto-renewal.",
         },
         {
           q: "Is my family data safe?",
           a: "Yes. Your data is encrypted and never shared with third parties.",
         },
         {
-          q: "Can I export my insights?",
-          a: "Yes, paid plans let you export reports and workbooks as PDF.",
+          q: "How do I receive my Complete Report?",
+          a: "As soon as your payment is confirmed, the full personalized PDF is sent automatically to your email, with a resend option if it doesn't arrive.",
         },
       ],
     },
     finalCta: {
       title: "Ready to illuminate your path?",
-      subtitle: "Join thousands who found peace and clarity through the wisdom of the Tree of Life.",
+      subtitle: "Discover the family pattern shaping your life right now — and start changing it today, with the wisdom of the Tree of Life.",
       button: "Start free journey",
       note: "✦ Coming soon: version for therapists and facilitators",
     },
@@ -1344,7 +1288,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
   es: {
     nav: {
       features: "Funciones",
-      testimonials: "Testimonios",
       faq: "Preguntas",
       cta: "Empezar gratis",
     },
@@ -1394,30 +1337,6 @@ export const dictionaries: Record<Locale, Dictionary> = {
         },
       ],
     },
-    testimonials: {
-      title: "Voces de la comunidad",
-      subtitle: "Historias reales de quienes ya recorrieron este camino.",
-      items: [
-        {
-          quote:
-            "Descubrí patrones generacionales que 10 años de terapia no habían revelado. La visualización en el Árbol de la Vida es reveladora.",
-          name: "Marina S.",
-          role: "Terapeuta holística",
-        },
-        {
-          quote:
-            "Lo uso con mis clientes cada semana. La combinación de Guematria con constelación sistémica es única en el mercado.",
-          name: "Rafael M.",
-          role: "Coach sistémico",
-        },
-        {
-          quote:
-            "Las prácticas diarias cambiaron mi relación con mi madre. Cada día recibo una idea que tiene sentido perfecto.",
-          name: "Claudia P.",
-          role: "Buscadora espiritual",
-        },
-      ],
-    },
     leadForm: {
       title: "Comienza tu viaje ahora",
       subtitle: "Deja tu nombre y correo para desbloquear tu mapa familiar gratuito y continuar directo en la app.",
@@ -1447,22 +1366,22 @@ export const dictionaries: Record<Locale, Dictionary> = {
           a: "No. Es una herramienta complementaria de autoconocimiento y no sustituye el acompañamiento psicológico o terapéutico profesional.",
         },
         {
-          q: "¿Puedo cancelar mi suscripción en cualquier momento?",
-          a: "Sí, puedes cancelar cuando quieras, directamente en la configuración de tu cuenta, sin trámites.",
+          q: "¿El Informe Completo es una suscripción?",
+          a: "No. Es un pago único para desbloquear tu Informe Completo en PDF — sin mensualidad ni renovación automática.",
         },
         {
           q: "¿Mis datos familiares están seguros?",
           a: "Sí. Tus datos están cifrados y nunca se comparten con terceros.",
         },
         {
-          q: "¿Puedo exportar mis perspectivas?",
-          a: "Sí, los planes de pago permiten exportar informes y cuadernos de trabajo en PDF.",
+          q: "¿Cómo recibo mi Informe Completo?",
+          a: "En cuanto se confirma el pago, el PDF completo y personalizado se envía automáticamente a tu correo, con opción de reenvío si no llega.",
         },
       ],
     },
     finalCta: {
       title: "¿Listo para iluminar tu camino?",
-      subtitle: "Únete a miles de personas que encontraron paz y claridad a través de la sabiduría del Árbol de la Vida.",
+      subtitle: "Descubre ahora el patrón familiar que está moldeando tu vida — y empieza a cambiarlo hoy, con la sabiduría del Árbol de la Vida.",
       button: "Iniciar viaje gratis",
       note: "✦ Próximamente: versión para terapeutas y facilitadores",
     },

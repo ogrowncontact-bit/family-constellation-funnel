@@ -16,9 +16,6 @@ export function Header() {
           <a href="#features" className="hover:text-foreground">
             {t.nav.features}
           </a>
-          <a href="#testimonials" className="hover:text-foreground">
-            {t.nav.testimonials}
-          </a>
           <a href="#faq" className="hover:text-foreground">
             {t.nav.faq}
           </a>
